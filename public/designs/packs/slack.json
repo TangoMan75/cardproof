@@ -1,0 +1,42 @@
+{
+  "target": "slack",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "rendererRange": ">=1.0.0 <2.0.0",
+  "canonical": { "width": 500, "dpr": 1, "locale": "en-US", "theme": "light" },
+  "tokens": {
+    "fontFamily": "Lato, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "background": "#ffffff",
+    "pageBackground": "#f8f8f8",
+    "text": "#1d1c1d",
+    "muted": "#616061",
+    "title": "#1264a3",
+    "border": "#e0e0e0",
+    "radius": "8px",
+    "padding": "12px",
+    "titleSize": "18px",
+    "titleWeight": "700",
+    "titleLineClamp": 2,
+    "descriptionSize": "15px",
+    "descriptionLineClamp": 3,
+    "imageRatio": "1.91 / 1",
+    "imageRadius": "8px",
+    "accent": "#dddddd",
+    "shadow": "none"
+  },
+  "provenance": {
+    "sourceUrls": [
+      "https://api.slack.com/reference/messaging/link-unfurling",
+      "https://api.slack.com/messaging/composing/layouts"
+    ],
+    "captureProfiles": [
+      {
+        "label": "Channel unfurl",
+        "url": "https://app.slack.com/client",
+        "selector": "[data-qa=\"message_content\"]"
+      }
+    ],
+    "capturedAt": "2026-12-12",
+    "notes": "Light-theme channel unfurl with a left rule and favicon."
+  }
+}

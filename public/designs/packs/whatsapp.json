@@ -1,0 +1,42 @@
+{
+  "target": "whatsapp",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "rendererRange": ">=1.0.0 <2.0.0",
+  "canonical": { "width": 380, "dpr": 1, "locale": "en-US", "theme": "light" },
+  "tokens": {
+    "fontFamily": "Helvetica, Arial, sans-serif",
+    "background": "#ffffff",
+    "pageBackground": "#efeae2",
+    "text": "#111b21",
+    "muted": "#667781",
+    "title": "#111b21",
+    "border": "#e9edef",
+    "radius": "8px",
+    "padding": "8px",
+    "titleSize": "14px",
+    "titleWeight": "500",
+    "titleLineClamp": 2,
+    "descriptionSize": "13px",
+    "descriptionLineClamp": 2,
+    "imageRatio": "1 / 1",
+    "imageRadius": "6px",
+    "accent": "#25d366",
+    "shadow": "0 1px 0.5px rgba(11, 20, 26, 0.13)"
+  },
+  "provenance": {
+    "sourceUrls": [
+      "https://faq.whatsapp.com/665729697598476",
+      "https://faq.whatsapp.com/5913398998672934"
+    ],
+    "captureProfiles": [
+      {
+        "label": "Chat link preview",
+        "url": "https://web.whatsapp.com/",
+        "selector": "[data-testid=\"msg-container\"]"
+      }
+    ],
+    "capturedAt": "2026-12-12",
+    "notes": "Desktop received-message link preview with a square thumbnail."
+  }
+}

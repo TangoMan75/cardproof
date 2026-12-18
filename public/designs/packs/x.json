@@ -1,0 +1,42 @@
+{
+  "target": "x",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "rendererRange": ">=1.0.0 <2.0.0",
+  "canonical": { "width": 550, "dpr": 1, "locale": "en-US", "theme": "light" },
+  "tokens": {
+    "fontFamily": "Chirp, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "background": "#ffffff",
+    "pageBackground": "#ffffff",
+    "text": "#0f1419",
+    "muted": "#536471",
+    "title": "#0f1419",
+    "border": "#cfd9de",
+    "radius": "16px",
+    "padding": "12px",
+    "titleSize": "15px",
+    "titleWeight": "700",
+    "titleLineClamp": 2,
+    "descriptionSize": "15px",
+    "descriptionLineClamp": 2,
+    "imageRatio": "1.91 / 1",
+    "imageRadius": "0px",
+    "accent": "#1d9bf0",
+    "shadow": "none"
+  },
+  "provenance": {
+    "sourceUrls": [
+      "https://developer.x.com/en/docs/x-for-websites/cards/overview/abouts-cards",
+      "https://developer.x.com/en/docs/x-for-websites/cards/guides/getting-started"
+    ],
+    "captureProfiles": [
+      {
+        "label": "Timeline card",
+        "url": "https://x.com/",
+        "selector": "article"
+      }
+    ],
+    "capturedAt": "2026-12-12",
+    "notes": "Light-theme timeline card. Summary uses a square thumbnail; large image and player use full-width surfaces."
+  }
+}

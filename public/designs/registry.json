@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12T00:00:00.000Z",
+  "packs": [
+    {
+      "target": "google",
+      "latest": "1.0.0",
+      "packUrl": "packs/google.json",
+      "sha256": "a46a4e1565f22e4669a741e14de04ac5acdcf21ef00c02972567b92b73372ab2",
+      "rendererRange": ">=1.0.0 <2.0.0",
+      "sourceUrls": [
+        "https://developers.google.com/search/docs/appearance/title-link",
+        "https://developers.google.com/search/docs/appearance/snippet",
+        "https://developers.google.com/search/docs/appearance/site-names"
+      ]
+    },
+    {
+      "target": "facebook",
+      "latest": "1.0.0",
+      "packUrl": "packs/facebook.json",
+      "sha256": "e0e052471e47a5fef0b3e65955484698b68d70c2b261b78069dff4dbd6647886",
+      "rendererRange": ">=1.0.0 <2.0.0",
+      "sourceUrls": [
+        "https://developers.facebook.com/docs/sharing/webmasters/",
+        "https://developers.facebook.com/docs/sharing/best-practices/"
+      ]
+    },
+    {
+      "target": "x",
+      "latest": "1.0.0",
+      "packUrl": "packs/x.json",
+      "sha256": "370b802de5c52fa1513b885610faa04ac885363352c6b398838e42a127995123",
+      "rendererRange": ">=1.0.0 <2.0.0",
+      "sourceUrls": [
+        "https://developer.x.com/en/docs/x-for-websites/cards/overview/abouts-cards",
+        "https://developer.x.com/en/docs/x-for-websites/cards/guides/getting-started"
+      ]
+    },
+    {
+      "target": "linkedin",
+      "latest": "1.0.0",
+      "packUrl": "packs/linkedin.json",
+      "sha256": "d9fc0c5bf1d5df1499cd35d0ad725f0b0fd333f6daca8a66e87cc35a7fee5d76",
+      "rendererRange": ">=1.0.0 <2.0.0",
+      "sourceUrls": [
+        "https://www.linkedin.com/help/linkedin/answer/a521928",
+        "https://www.linkedin.com/help/linkedin/answer/a507508"
+      ]
+    },
+    {
+      "target": "whatsapp",
+      "latest": "1.0.0",
+      "packUrl": "packs/whatsapp.json",
+      "sha256": "bce6af85a698aa27b24c838996c227e806060c3b000e0ea65439201e8a7c6ed4",
+      "rendererRange": ">=1.0.0 <2.0.0",
+      "sourceUrls": [
+        "https://faq.whatsapp.com/665729697598476",
+        "https://faq.whatsapp.com/5913398998672934"
+      ]
+    },
+    {
+      "target": "discord",
+      "latest": "1.0.0",
+      "packUrl": "packs/discord.json",
+      "sha256": "ee2354fcf35615c3bce1bdca6937566152183f373171d4b4ad610828271ffed8",
+      "rendererRange": ">=1.0.0 <2.0.0",
+      "sourceUrls": [
+        "https://discord.com/developers/docs/resources/message#embed-object"
+      ]
+    },
+    {
+      "target": "slack",
+      "latest": "1.0.0",
+      "packUrl": "packs/slack.json",
+      "sha256": "dbdfb9c52b065a97f1261b340c8526e587dcf75eaa1ece336e8577f9fbe32ce0",
+      "rendererRange": ">=1.0.0 <2.0.0",
+      "sourceUrls": [
+        "https://api.slack.com/reference/messaging/link-unfurling",
+        "https://api.slack.com/messaging/composing/layouts"
+      ]
+    }
+  ]
+}

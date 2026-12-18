@@ -1,0 +1,8 @@
+node_modules/
+dist/
+release/
+.vite/
+*.log
+test-results/
+public/designs/diffs/
+public/designs/candidates/

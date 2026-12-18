@@ -1,0 +1,42 @@
+{
+  "target": "facebook",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "rendererRange": ">=1.0.0 <2.0.0",
+  "canonical": { "width": 500, "dpr": 1, "locale": "en-US", "theme": "light" },
+  "tokens": {
+    "fontFamily": "'Segoe UI', Helvetica, Arial, sans-serif",
+    "background": "#ffffff",
+    "pageBackground": "#f0f2f5",
+    "text": "#1d2129",
+    "muted": "#606770",
+    "title": "#1d2129",
+    "border": "#dddfe2",
+    "radius": "8px",
+    "padding": "12px",
+    "titleSize": "16px",
+    "titleWeight": "600",
+    "titleLineClamp": 2,
+    "descriptionSize": "14px",
+    "descriptionLineClamp": 2,
+    "imageRatio": "1.91 / 1",
+    "imageRadius": "0px",
+    "accent": "#1877f2",
+    "shadow": "0 1px 2px rgba(0, 0, 0, 0.1)"
+  },
+  "provenance": {
+    "sourceUrls": [
+      "https://developers.facebook.com/docs/sharing/webmasters/",
+      "https://developers.facebook.com/docs/sharing/best-practices/"
+    ],
+    "captureProfiles": [
+      {
+        "label": "Feed link card",
+        "url": "https://www.facebook.com/",
+        "selector": "[role=\"article\"]"
+      }
+    ],
+    "capturedAt": "2026-12-12",
+    "notes": "Light-theme feed link card. Domain is uppercase; Twitter-only tags are ignored."
+  }
+}

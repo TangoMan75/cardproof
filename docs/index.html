@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cardproof — See every card before you publish</title>
+    <meta name="description" content="Cardproof is a Chrome extension that reads page metadata and renders local previews for Google, Facebook, X, LinkedIn, WhatsApp, Discord, and Slack.">
+    <meta name="author" content="Matthias Morin">
+    <meta name="theme-color" content="#0a1020">
+    <link rel="canonical" href="https://tangoman75.github.io/cardproof/">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/touch-icon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cardproof — See every card before you publish">
+    <meta property="og:description" content="Cardproof is a Chrome extension that reads page metadata and renders local previews for Google, Facebook, X, LinkedIn, WhatsApp, Discord, and Slack.">
+    <meta property="og:site_name" content="Cardproof">
+    <meta property="og:url" content="https://tangoman75.github.io/cardproof/">
+    <meta property="og:image" content="https://tangoman75.github.io/cardproof/assets/og.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cardproof social card with an X link preview">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cardproof — See every card before you publish">
+    <meta name="twitter:description" content="Cardproof reads page metadata and renders local previews for seven search, social, and chat targets.">
+    <meta name="twitter:image" content="https://tangoman75.github.io/cardproof/assets/og.png">
+    <meta name="twitter:image:alt" content="Cardproof social card with an X link preview">
+
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      document.documentElement.classList.remove('no-js');
+      document.documentElement.classList.add('js');
+      window.__revealFallback = window.setTimeout(function () {
+        document.documentElement.classList.remove('js');
+      }, 3000);
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Cardproof home">
+          <img src="assets/logo.png" width="32" height="32" alt="">
+          <span>Cardproof</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#previews">Previews</a>
+          <a href="#design-lab">Design Lab</a>
+          <a href="#install">Install</a>
+          <a class="nav-github" href="https://github.com/tangoman75/cardproof" target="_blank" rel="noreferrer">
+            GitHub
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </nav>
+
+        <details class="mobile-menu">
+          <summary><span>Menu</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+          <nav aria-label="Mobile">
+            <a href="#features">Features</a>
+            <a href="#previews">Previews</a>
+            <a href="#design-lab">Design Lab</a>
+            <a href="#install">Install</a>
+            <a href="https://github.com/tangoman75/cardproof" target="_blank" rel="noreferrer">GitHub</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Chrome extension · Manifest V3</p>
+            <h1 id="hero-title">See every card <span>before</span> you publish.</h1>
+            <p class="lead">One popup for search, social, and chat previews — with the metadata behind every card. Rendered locally, never by the target platform.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#install">
+                Run it locally
+                <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/tangoman75/cardproof" target="_blank" rel="noreferrer">View source</a>
+            </div>
+            <ul class="proof">
+              <li><strong>7</strong><span>preview targets</span></li>
+              <li><strong>7</strong><span>metadata standards</span></li>
+              <li><strong>44</strong><span>pixel fixtures</span></li>
+            </ul>
+          </div>
+
+          <figure class="hero-figure">
+            <div class="hero-shot-wrap">
+              <a class="shot-link" href="assets/popup-x.png" title="Open full-size screenshot" aria-label="Open the full-size X popup screenshot" data-caption="Actual popup from the built extension: X target tab with a large-image card.">
+                <img src="assets/popup-x.png" width="1560" height="1200" fetchpriority="high" alt="Cardproof popup showing the X tab and a large-image link preview">
+              </a>
+            </div>
+            <figcaption>Actual popup from the built extension. X card preview at 2×.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="targets" aria-label="Preview targets">
+        <div class="wrap targets-inner">
+          <span class="targets-label">Preview targets</span>
+          <ul class="target-chips" aria-label="Supported targets">
+            <li>Google</li>
+            <li>Facebook</li>
+            <li>X</li>
+            <li>LinkedIn</li>
+            <li>WhatsApp</li>
+            <li>Discord</li>
+            <li>Slack</li>
+          </ul>
+          <span class="targets-note">One popup. Seven surfaces.</span>
+        </div>
+      </section>
+
+      <section class="section section--features" id="features" aria-labelledby="features-title">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="eyebrow">What it does</p>
+            <h2 id="features-title">One page. Seven previews. Zero guesswork.</h2>
+            <p>Cardproof reads what the page declares, applies each target's fallback rules, and renders the card inside the extension.</p>
+          </header>
+
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h18M8 9v11" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <h3>Seven target tabs</h3>
+              <p>Google, Facebook, X, LinkedIn, WhatsApp, Discord, and Slack, each with its own hierarchy, crop, and truncation.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <h3>A real metadata engine</h3>
+              <p>Open Graph, Twitter Cards, Schema.org JSON-LD, oEmbed, Dublin Core, standard HTML, and web app manifests.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3 4.5 6v5c0 4.8 3.2 8.1 7.5 10 4.3-1.9 7.5-5.2 7.5-10V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.7 12 2.1 2.1 4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3>Local by design</h3>
+              <p>No target iframes. Cards render inside the extension, and the platforms are never asked to draw a preview.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 7h10M4 12h16M4 17h7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="18" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <h3>Fallback chains, labelled</h3>
+              <p>X prefers <code>twitter:*</code>, then Open Graph, then HTML. Facebook ignores Twitter-only fields. Every source is visible.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><rect x="4" y="4" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="4" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4" y="14" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M14 17h6M17 14v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Pixel regression</h3>
+              <p>44 canonical fixtures, a zero-pixel threshold, and approved baselines. A changed render becomes a visible diff, not a surprise.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 4h14v16H5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 8h8M8 12h5M8 16h7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Design Lab</h3>
+              <p>Compare installed packs with the registry, watch official sources, retrieve checksum-validated updates, and roll back.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--paper" id="previews" aria-labelledby="previews-title">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="eyebrow">Inside the popup</p>
+            <h2 id="previews-title">The card is only half the story.</h2>
+            <p>Each target gets the fields it actually uses. The Metadata tab keeps the evidence beside the preview.</p>
+            <p class="section-hint">Select any screenshot to enlarge it.</p>
+          </header>
+
+          <div class="gallery">
+            <figure class="gallery-item reveal">
+              <div class="gallery-copy">
+                <span class="gallery-label">01 · Search</span>
+                <h3>Google, without the guesswork.</h3>
+                <p>Favicon, site name, breadcrumb, title, and snippet. The preview follows the HTML title and meta description first, then falls back.</p>
+                <ul class="mini-list">
+                  <li>Canonical URL and breadcrumb</li>
+                  <li>Site name from WebSite or Open Graph</li>
+                  <li>Favicon fallback to <code>/favicon.ico</code></li>
+                </ul>
+              </div>
+              <a class="shot-link" href="assets/popup-google.png" title="Open full-size screenshot" aria-label="Open the full-size Google preview screenshot" data-caption="Cardproof popup: Google search result tab with a title, breadcrumb, and snippet.">
+                <img src="assets/popup-google.png" width="1560" height="1200" loading="lazy" decoding="async" alt="Cardproof popup showing a Google search result preview">
+              </a>
+            </figure>
+
+            <figure class="gallery-item gallery-item--reverse reveal">
+              <div class="gallery-copy">
+                <span class="gallery-label">02 · Evidence</span>
+                <h3>Every source, one audit trail.</h3>
+                <p>Inspect JSON-LD entities, oEmbed endpoints, Dublin Core terms, and manifest fields without leaving the popup.</p>
+                <ul class="mini-list">
+                  <li>Grouped Open Graph images</li>
+                  <li>Schema.org <code>@graph</code> and arrays</li>
+                  <li>Manifest icons and start URL</li>
+                </ul>
+              </div>
+              <a class="shot-link" href="assets/popup-metadata.png" title="Open full-size screenshot" aria-label="Open the full-size Metadata tab screenshot" data-caption="Cardproof popup: Metadata tab with standard HTML and Open Graph values.">
+                <img src="assets/popup-metadata.png" width="1560" height="1200" loading="lazy" decoding="async" alt="Cardproof popup showing the Metadata tab with standard HTML and Open Graph values">
+              </a>
+            </figure>
+
+            <figure class="gallery-item gallery-item--wide reveal">
+              <div class="gallery-copy">
+                <span class="gallery-label">03 · Verification</span>
+                <h3>The lab that keeps it honest.</h3>
+                <p>Versions, source hashes, visual status, and the latest pixel report. Retrieve a pack only after its checksum and renderer range pass.</p>
+                <ul class="mini-list">
+                  <li>Installed vs registry versions</li>
+                  <li>Official source watches</li>
+                  <li>44 visual fixtures · zero-pixel threshold</li>
+                </ul>
+              </div>
+              <a class="shot-link" href="assets/design-lab.png" title="Open full-size screenshot" aria-label="Open the full-size Design Lab screenshot" data-caption="Cardproof Design Lab: target status, source checks, and the visual regression summary.">
+                <img src="assets/design-lab.png" width="2850" height="2400" loading="lazy" decoding="async" alt="Cardproof Design Lab showing target status rows and the visual regression report">
+              </a>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dark design-lab" id="design-lab" aria-labelledby="design-lab-title">
+        <div class="wrap design-grid">
+          <div class="design-copy reveal">
+            <p class="eyebrow">Design Lab</p>
+            <h2 id="design-lab-title">Pixel-perfect is a maintenance job.</h2>
+            <p>Targets change. The Design Lab makes the change visible: what is installed, what the registry knows, what the official sources say, and what the last visual run proved.</p>
+            <ul class="check-list">
+              <li><span>Registry + source watch</span><small>Compare versions and detect changed official sources.</small></li>
+              <li><span>Checksum-validated installs</span><small>Atomic retrieval, renderer-range checks, and rollback.</small></li>
+              <li><span>Capture, review, promote</span><small>Bring a real target reference into the baseline workflow.</small></li>
+            </ul>
+            <p class="small-note">The extension page only reads reports. Browser profiles, session data, and scanned page content stay in the local runner.</p>
+          </div>
+
+          <div class="command-stack reveal">
+            <div class="command-card">
+              <div class="command-head">
+                <span class="command-label">Run the visual suite</span>
+                <button class="copy-button" type="button" aria-label="Copy the visual test command" data-copy="npm run test:visual">Copy</button>
+              </div>
+              <code>npm run test:visual</code>
+            </div>
+            <div class="command-card">
+              <div class="command-head">
+                <span class="command-label">Capture a reference</span>
+                <button class="copy-button" type="button" aria-label="Copy the reference capture command" data-copy="npm run capture -- --url 'https://x.com/' --selector 'article' --out public/designs/candidates/x-default.png">Copy</button>
+              </div>
+              <code>npm run capture -- --url 'https://x.com/' --selector 'article' --out public/designs/candidates/x-default.png</code>
+            </div>
+            <div class="command-card">
+              <div class="command-head">
+                <span class="command-label">Promote after review</span>
+                <button class="copy-button" type="button" aria-label="Copy the baseline promotion command" data-copy="npm run promote -- --target x">Copy</button>
+              </div>
+              <code>npm run promote -- --target x</code>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--install" id="install" aria-labelledby="install-title">
+        <div class="wrap install-grid">
+          <div class="install-copy reveal">
+            <p class="eyebrow">Quick start</p>
+            <h2 id="install-title">Build once. Load unpacked.</h2>
+            <p>There is no Chrome Web Store listing yet. Run the extension from source in a minute — no account, no build server, no telemetry.</p>
+            <ul class="prereq-list" aria-label="Requirements">
+              <li>Node.js 22.12+</li>
+              <li>Chrome 120+</li>
+              <li>npm</li>
+            </ul>
+            <p class="small-note">Visual regression additionally needs Playwright Chromium or a Chrome path.</p>
+          </div>
+
+          <div class="install-card reveal">
+            <ol class="steps">
+              <li><strong>Clone and install</strong><span>Fetch the repository and dependencies.</span></li>
+              <li><strong>Build the extension</strong><span>Generate the registry and bundle <code>dist/</code>.</span></li>
+              <li><strong>Load unpacked</strong><span>Open <code>chrome://extensions</code>, enable Developer mode, choose <code>dist/</code>.</span></li>
+            </ol>
+            <div class="code-block">
+              <code>git clone https://github.com/tangoman75/cardproof
+cd cardproof
+npm install &amp;&amp; npm run build</code>
+              <button class="copy-button" type="button" aria-label="Copy the install and build commands" data-copy="git clone https://github.com/tangoman75/cardproof&#10;cd cardproof&#10;npm install &amp;&amp; npm run build">Copy</button>
+            </div>
+            <p class="small-note">Select <code>dist/</code>, not the repository root. Branded Chrome builds may ignore <code>--load-extension</code> in automation; Chrome for Testing and Chromium do not.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--reference" id="reference" aria-labelledby="reference-title">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="eyebrow">Reference</p>
+            <h2 id="reference-title">What it reads. What it won't fake.</h2>
+            <p>The extension is intentionally narrow: metadata it can prove, previews it can render locally, and limits it states plainly.</p>
+          </header>
+
+          <div class="reference-grid">
+            <div class="table-wrap reveal">
+              <table>
+                <thead><tr><th scope="col">Standard</th><th scope="col">Source</th></tr></thead>
+                <tbody>
+                  <tr><td>Standard HTML</td><td><code>title</code>, meta, canonical, icons, lang, charset</td></tr>
+                  <tr><td>Open Graph</td><td><code>og:*</code>, grouped image properties</td></tr>
+                  <tr><td>Twitter Cards</td><td><code>twitter:*</code>, summary, large image, player, app</td></tr>
+                  <tr><td>Schema.org</td><td><code>application/ld+json</code>, arrays, <code>@graph</code>, nested entities</td></tr>
+                  <tr><td>oEmbed</td><td>JSON and XML discovery links; resolution on demand</td></tr>
+                  <tr><td>Dublin Core</td><td><code>DC.*</code> and <code>DCTERMS.*</code>, repeatable values</td></tr>
+                  <tr><td>Web App Manifest</td><td>Linked manifest with manifest-relative URL resolution</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="reference-side">
+              <article class="ref-card reveal">
+                <h3>Preview targets</h3>
+                <p>Google · Facebook · X · LinkedIn · WhatsApp · Discord · Slack</p>
+                <p class="ref-muted">Each target has its own renderer and design pack.</p>
+              </article>
+              <article class="ref-card reveal">
+                <h3>Guardrails</h3>
+                <ul class="guardrail-list">
+                  <li>Local simulations, not official platform output.</li>
+                  <li>Zero-pixel identity only in the canonical Chromium environment.</li>
+                  <li>Shipped baselines are initial references; promote a target capture for verified fidelity.</li>
+                  <li>No unattended authenticated scraping and no remote code in design packs.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" aria-labelledby="cta-title">
+        <div class="wrap cta-inner">
+          <p class="eyebrow">Local first by design</p>
+          <h2 id="cta-title">Audit the card before the card goes live.</h2>
+          <p>Inspect the metadata, verify the preview, and keep the design honest — without sending the page to a target platform.</p>
+          <a class="btn btn-white" href="https://github.com/tangoman75/cardproof" target="_blank" rel="noreferrer">View Cardproof on GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Cardproof home">
+            <img src="assets/logo.png" width="32" height="32" alt="">
+            <span>Cardproof</span>
+          </a>
+          <p>Local metadata previews for search, social, and chat cards.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="https://github.com/tangoman75/cardproof" target="_blank" rel="noreferrer">Repository</a>
+          <a href="https://github.com/tangoman75/cardproof/issues" target="_blank" rel="noreferrer">Issues</a>
+          <a href="https://github.com/tangoman75/cardproof/releases" target="_blank" rel="noreferrer">Releases</a>
+          <a href="https://github.com/tangoman75/cardproof/tree/main/specs" target="_blank" rel="noreferrer">Specs</a>
+          <a href="https://github.com/tangoman75/cardproof#license" target="_blank" rel="noreferrer">License</a>
+        </nav>
+        <div class="footer-note">
+          <p>License not specified. See the repository README before redistributing.</p>
+          <p>Not affiliated with Google, Meta, X, Microsoft, Salesforce, or Discord.</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Matthias Morin</span>
+        <span>Built with real extension captures and zero-pixel baselines.</span>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
+      <button class="lightbox-close" type="button" aria-label="Close screenshot preview">Close</button>
+      <figure class="lightbox-content">
+        <img id="lightbox-image" src="assets/logo.png" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+
+    <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+    <script src="script.js" defer></script>
+  </body>
+</html>

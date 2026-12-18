@@ -1,0 +1,13 @@
+{
+  "baseFixtures": [
+    "default",
+    "long",
+    "minimal",
+    "no-image",
+    "broken-image",
+    "non-latin"
+  ],
+  "targetSpecific": {
+    "x": ["x-summary", "x-player"]
+  }
+}

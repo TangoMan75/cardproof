@@ -1,0 +1,43 @@
+{
+  "target": "google",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "rendererRange": ">=1.0.0 <2.0.0",
+  "canonical": { "width": 600, "dpr": 1, "locale": "en-US", "theme": "light" },
+  "tokens": {
+    "fontFamily": "Arial, 'Helvetica Neue', sans-serif",
+    "background": "#ffffff",
+    "pageBackground": "#ffffff",
+    "text": "#202124",
+    "muted": "#4d5156",
+    "title": "#1a0dab",
+    "border": "#ffffff",
+    "radius": "0px",
+    "padding": "0px",
+    "titleSize": "20px",
+    "titleWeight": "400",
+    "titleLineClamp": 2,
+    "descriptionSize": "14px",
+    "descriptionLineClamp": 2,
+    "imageRatio": "1.91 / 1",
+    "imageRadius": "8px",
+    "accent": "#1a0dab",
+    "shadow": "none"
+  },
+  "provenance": {
+    "sourceUrls": [
+      "https://developers.google.com/search/docs/appearance/title-link",
+      "https://developers.google.com/search/docs/appearance/snippet",
+      "https://developers.google.com/search/docs/appearance/site-names"
+    ],
+    "captureProfiles": [
+      {
+        "label": "Desktop search result",
+        "url": "https://www.google.com/search?q=example",
+        "selector": "#search .MjjYud"
+      }
+    ],
+    "capturedAt": "2026-12-12",
+    "notes": "Desktop light-theme search result. Site name prefers Schema.org WebSite, then og:site_name."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "cardproof",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cardproof — Chrome extension for link preview metadata and pixel-perfect card regression",
+  "scripts": {
+    "build": "node tools/build-registry.mjs && vite build",
+    "package": "npm run build && node scripts/package-extension.js",
+    "dev": "node tools/build-registry.mjs && vite",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:visual": "npm run build && node tools/visual-test.mjs",
+    "test:visual:update": "npm run build && node tools/visual-test.mjs --update",
+    "capture": "node tools/capture.mjs",
+    "promote": "node tools/promote-baseline.mjs",
+    "verify": "npm run typecheck && npm test && npm run build && node tools/visual-test.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "jsdom": "^31.2.0",
+    "pixelmatch": "^8.0.0",
+    "playwright-core": "^1.66.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

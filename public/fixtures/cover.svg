@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b57d0"/>
+      <stop offset="1" stop-color="#0f9d58"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="140" r="220" fill="#ffffff" opacity="0.12"/>
+  <circle cx="230" cy="540" r="170" fill="#ffffff" opacity="0.1"/>
+  <g fill="#ffffff" font-family="Arial, Helvetica, sans-serif">
+    <text x="80" y="220" font-size="38" letter-spacing="8" opacity="0.85">CARDPROOF</text>
+    <text x="80" y="345" font-size="92" font-weight="700">Every tag.</text>
+    <text x="80" y="445" font-size="92" font-weight="700">Every preview.</text>
+    <text x="82" y="520" font-size="32" opacity="0.8">Open Graph · Twitter Cards · JSON-LD · oEmbed</text>
+  </g>
+</svg>

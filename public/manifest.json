@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Cardproof",
+  "version": "0.1.0",
+  "description": "Cardproof inspects page metadata and previews how a page appears on Google, Facebook, X, LinkedIn, WhatsApp, Discord, and Slack.",
+  "minimum_chrome_version": "120",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0bBIh8r0Fu0ki23n9N8LaFBVxpXXKcywUhE7MlmuvAo3Ok4MDPcrxuuLwtW7KYzuC39OOSJ/TmQFIAyavsYK/ZrgNPYqWywbTidMbC6tB3LZGpz7tCYAqgNDtI05OWq55vfJEkt6k3jAQsxNe26hHV8TrJ6fkIZKJu6WfxppfHuewnZh4mcrh0sOyuC1razKubA8RhYBnh2LV6GlXGyyvG8aGptHPpjxEQnoYcgiLjct3usJci+WgfblkGvMrGr+ugd+GZKgL4PIwCwqyx4vPA5t3n95zJRJRdhdvYtDIHOomu0igazR0aVB0aYkv1as5kAxScEbk8DngnpNJV+CRwIDAQAB",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Cardproof",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "options_page": "design-lab.html"
+}

@@ -1,0 +1,41 @@
+{
+  "target": "discord",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "rendererRange": ">=1.0.0 <2.0.0",
+  "canonical": { "width": 432, "dpr": 1, "locale": "en-US", "theme": "dark" },
+  "tokens": {
+    "fontFamily": "'gg sans', 'Noto Sans', Helvetica, Arial, sans-serif",
+    "background": "#2b2d31",
+    "pageBackground": "#313338",
+    "text": "#dbdee1",
+    "muted": "#b5bac1",
+    "title": "#00a8fc",
+    "border": "#1e1f22",
+    "radius": "4px",
+    "padding": "16px",
+    "titleSize": "16px",
+    "titleWeight": "600",
+    "titleLineClamp": 2,
+    "descriptionSize": "14px",
+    "descriptionLineClamp": 3,
+    "imageRatio": "1.91 / 1",
+    "imageRadius": "4px",
+    "accent": "#5865f2",
+    "shadow": "none"
+  },
+  "provenance": {
+    "sourceUrls": [
+      "https://discord.com/developers/docs/resources/message#embed-object"
+    ],
+    "captureProfiles": [
+      {
+        "label": "Dark-theme embed",
+        "url": "https://discord.com/app",
+        "selector": "[class*=\"embed\"]"
+      }
+    ],
+    "capturedAt": "2026-12-12",
+    "notes": "Discord dark-theme embed with a left accent rule."
+  }
+}
